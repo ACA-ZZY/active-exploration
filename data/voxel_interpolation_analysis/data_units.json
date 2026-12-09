@@ -1,0 +1,46 @@
+{
+  "methods": [
+    "nearest",
+    "linear",
+    "tps",
+    "cubic"
+  ],
+  "method_labels": {
+    "nearest": "Nearest-neighbour",
+    "linear": "Linear (Delaunay)",
+    "tps": "Thin-plate spline RBF",
+    "cubic": "Cubic RBF"
+  },
+  "slope_ratios": [
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.25,
+    2.5,
+    2.75,
+    3.0
+  ],
+  "voxel_grid_shape": [
+    104,
+    40,
+    120
+  ],
+  "voxel_edge_m": 0.5,
+  "voxel_convention": "grid-point-centered cube [i-0.5, i+0.5]^3 in voxel units",
+  "heldout_material_columns": [
+    "friction angle (degree)",
+    "cohesion (Pa)"
+  ],
+  "metric": "Crossing-voxel NRMSE against 4x4x4 in-slope sub-volume weighted reference",
+  "normalization": "Element-volume-weighted standard deviation of each finite-element parameter field per slope, averaged across friction angle and cohesion, then across all ten slope ratios",
+  "reference_subdivisions": 4,
+  "linear_elongated_tetrahedron_factor": 2.0,
+  "rbf_neighbors": 64,
+  "rbf_polynomial_degree": 1,
+  "timing_slope_ratio": "1:2.00",
+  "shared_enclosure_classification_time_s": 65.23700829199515,
+  "summary": "Arithmetic mean across ten slope ratios (Supplementary Fig. 6b)"
+}

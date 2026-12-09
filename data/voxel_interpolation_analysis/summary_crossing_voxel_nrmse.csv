@@ -1,0 +1,13 @@
+region,method,method_label,friction_angle_nrmse,cohesion_nrmse,mean_nrmse,slope_1_2_runtime_s
+all_crossing,nearest,Nearest-neighbour,0.391129,0.402317,0.396723,0.103897
+all_crossing,linear,Linear (Delaunay),0.238112,0.247621,0.242866,68.839112
+all_crossing,tps,Thin-plate spline RBF,0.333714,0.342454,0.338084,10.764105
+all_crossing,cubic,Cubic RBF,0.400872,0.412986,0.406929,10.010520
+interior,nearest,Nearest-neighbour,0.407095,0.418436,0.412766,
+interior,linear,Linear (Delaunay),0.233593,0.243287,0.238440,
+interior,tps,Thin-plate spline RBF,0.260997,0.273298,0.267147,
+interior,cubic,Cubic RBF,0.285082,0.297816,0.291449,
+surface,nearest,Nearest-neighbour,0.276940,0.286624,0.281782,
+surface,linear,Linear (Delaunay),0.260588,0.268307,0.264447,
+surface,tps,Thin-plate spline RBF,0.601167,0.604943,0.603055,
+surface,cubic,Cubic RBF,0.789074,0.805729,0.797401,

@@ -1,0 +1,9 @@
+training_schedule,epoch_allocation,split,output,epoch,n_folds,mean_loss,sd_loss
+single-stage,53 joint epochs,training,FS,53,10,5.57e-05,5.96e-06
+single-stage,53 joint epochs,training,displacement,53,10,0.004718,0.000624
+single-stage,53 joint epochs,validation,FS,53,10,0.000206,3.37e-05
+single-stage,53 joint epochs,validation,displacement,53,10,0.008977,0.000766
+two-stage,50 joint + 3 branch epochs,training,FS,53,10,2.85e-05,3.00e-06
+two-stage,50 joint + 3 branch epochs,training,displacement,53,10,0.003902,0.000267
+two-stage,50 joint + 3 branch epochs,validation,FS,53,10,0.000183,9.59e-06
+two-stage,50 joint + 3 branch epochs,validation,displacement,53,10,0.008506,0.000224

@@ -1,0 +1,22 @@
+# Formal 10-fold initial-surrogate architecture ablation settings (M0-M3)
+# Variants:
+#   M0: complete model (decoder spatial attention + FS attention pooling + OHEM topk=0.5)
+#   M1: displacement decoder SpatialAttention3D replaced with Identity
+#   M2: FS post-fusion SpatialAttentionPool3D replaced with GlobalAveragePool3D
+#   M3: mean smoothed absolute displacement error over all valid components (dis_topk=1.0, no OHEM)
+data_root: data/external/datasets
+fos_file: data/external/datasets/Fs.txt
+output_root: outputs/ablations
+variant: M0
+kfold: 10
+num_slopes: 10
+epochs: 50
+branch_finetune_epochs: 3
+batch_size: 1
+learning_rate: 0.0001
+fs_scale_min: 0.5
+fs_scale_max: 3.5
+validation_holdout: 1500
+device: cuda:0
+seed: 42
+pretrained_checkpoint:
